@@ -13,6 +13,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Adobe Illustrator](#alternative-to-adobe-illustrator) | [Inkscape](https://inkscape.org/release/) |
 | [Adobe Photoshop](#alternative-to-adobe-photoshop) | [GIMP](https://www.gimp.org/downloads/) |
 | [Adobe Premiere Pro](#alternative-to-adobe-premiere-pro) | [Kdenlive](https://kdenlive.org/download/) |
+| [AirDrop](#alternative-to-airdrop) | [LocalSend](https://localsend.org/download) |
 | [Alfred](#alternative-to-alfred) | [Quicksilver](https://github.com/quicksilver/Quicksilver/releases) |
 | [Bartender](#alternative-to-bartender) | [Thaw](https://github.com/thaw-app/Thaw/releases) |
 | [CapCut](#alternative-to-capcut) | [Shotcut](https://shotcut.org/download/) |
@@ -21,6 +22,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [CleanShot X](#alternative-to-cleanshot-x) | [macshot](https://github.com/sw33tLie/macshot/releases) |
 | [Cursor](#alternative-to-cursor) | [Zed](https://zed.dev/download) |
 | [DaisyDisk](#alternative-to-daisydisk) | [GrandPerspective](https://grandperspectiv.sourceforge.net/) |
+| [Dropbox](#alternative-to-dropbox) | [Syncthing](https://syncthing.net/downloads/) |
 | [Final Cut Pro](#alternative-to-final-cut-pro) | [Kdenlive](https://kdenlive.org/download/) |
 | [Little Snitch](#alternative-to-little-snitch) | [LuLu](https://objective-see.org/products/lulu.html) |
 | [Loom](#alternative-to-loom) | [OBS Studio](https://obsproject.com/download) |
@@ -31,6 +33,8 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [PDF Expert](#alternative-to-pdf-expert) | [ONLYOFFICE](https://www.onlyoffice.com/download-desktop) (edit text) · [Skim](https://skim-app.sourceforge.io/) (annotate) · [PDFsam Basic](https://pdfsam.org/pdfsam-basic/) (split or merge) |
 | [Postman](#alternative-to-postman) | [Bruno](https://github.com/usebruno/bruno/releases) |
 | [TextExpander](#alternative-to-textexpander) | [Espanso](https://espanso.org/docs/install/mac/) |
+| [Transmit](#alternative-to-transmit) | [Cyberduck](https://cyberduck.io/download/) (FTP/SFTP) |
+| [uTorrent](#alternative-to-utorrent) | [Transmission](https://transmissionbt.com/download) |
 | [WinZip](#alternative-to-winzip) | [PeaZip](https://peazip.github.io/peazip-macos) |
 
 ## Alternative to 1Password
@@ -54,6 +58,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Adobe Premiere Pro
 
 - **Kdenlive** — Edit video on a multi-track timeline with proxy clips, color correction, and subtitles. Try a short edit with your usual footage before moving an ongoing project. [Download](https://kdenlive.org/download/) · [Source](https://invent.kde.org/multimedia/kdenlive)
+
+## Alternative to AirDrop
+
+- **LocalSend** — Send files between your Mac and a Windows PC or Android phone on the same local network. Install LocalSend on both devices. [Download](https://localsend.org/download) · [Source](https://github.com/localsend/localsend)
 
 ## Alternative to Alfred
 
@@ -90,6 +98,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to DaisyDisk
 
 - **GrandPerspective** — Scan a disk or folder and see which files account for most of the space. Reveal files in Finder from the visual map. [Download and source](https://grandperspectiv.sourceforge.net/)
+
+## Alternative to Dropbox
+
+- **Syncthing** — Keep folders in sync between devices you control. Files live on your synced devices, and changes transfer when the devices can connect. [Download](https://syncthing.net/downloads/) · [Source](https://github.com/syncthing/syncthing)
 
 ## Alternative to Final Cut Pro
 
@@ -132,6 +144,16 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to TextExpander
 
 - **Espanso** — Expand short abbreviations into reusable text across apps. Manage snippets and triggers in YAML. [Download](https://espanso.org/docs/install/mac/) · [Source](https://github.com/espanso/espanso)
+
+## Alternative to Transmit
+
+- **Cyberduck** — Browse and transfer files over FTP, SFTP, or WebDAV, and connect to storage such as Amazon S3. [Download](https://cyberduck.io/download/) · [Source](https://github.com/iterate-ch/cyberduck)
+
+## Alternative to uTorrent
+
+*Also styled µTorrent.*
+
+- **Transmission** — Open magnet links and torrent files in a native macOS BitTorrent client. [Download](https://transmissionbt.com/download) · [Source](https://github.com/transmission/transmission)
 
 ## Alternative to WinZip
 
