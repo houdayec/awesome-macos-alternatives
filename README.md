@@ -35,6 +35,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Paste](#alternative-to-paste) | [Maccy](https://github.com/p0deje/Maccy/releases) |
 | [PDF Expert](#alternative-to-pdf-expert) | [ONLYOFFICE](https://www.onlyoffice.com/download-desktop) (edit text) · [Skim](https://skim-app.sourceforge.io/) (annotate) · [PDFsam Basic](https://pdfsam.org/pdfsam-basic/) (split or merge) |
 | [Postman](#alternative-to-postman) | [Bruno](https://github.com/usebruno/bruno/releases) |
+| [SoundSource](#alternative-to-soundsource) | [Vorssaint](https://github.com/vorssaint/vorssaint-utils/releases) |
 | [TeamViewer](#alternative-to-teamviewer) | [RustDesk](https://rustdesk.com/docs/en/client/mac/) |
 | [TextExpander](#alternative-to-textexpander) | [Espanso](https://espanso.org/docs/install/mac/) |
 | [Transmit](#alternative-to-transmit) | [Cyberduck](https://cyberduck.io/download/) (FTP/SFTP) |
@@ -157,6 +158,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Postman
 
 - **Bruno** — Build API requests, keep collections in local files, and version them with Git. Import individual Postman collections in the free edition. Bulk import requires Bruno Ultimate. [Download](https://github.com/usebruno/bruno/releases) · [Source](https://github.com/usebruno/bruno) · [Migration guide](https://docs.usebruno.com/get-started/import-export-data/postman-migration)
+
+## Alternative to SoundSource
+
+- **Vorssaint** — Adjust each app’s volume and send its audio to a different output from the menu bar. Requires an Apple Silicon Mac. [Download](https://github.com/vorssaint/vorssaint-utils/releases) · [Source](https://github.com/vorssaint/vorssaint-utils)
 
 ## Alternative to TeamViewer
 
