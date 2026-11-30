@@ -25,6 +25,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Dropbox](#alternative-to-dropbox) | [Syncthing](https://syncthing.net/downloads/) |
 | [Final Cut Pro](#alternative-to-final-cut-pro) | [Kdenlive](https://kdenlive.org/download/) |
 | [Hazel](#alternative-to-hazel) | [Forel](https://github.com/lab421/forel/releases) |
+| [Jump Desktop](#alternative-to-jump-desktop) | [Sill](https://getsill.app/download) |
 | [Little Snitch](#alternative-to-little-snitch) | [LuLu](https://objective-see.org/products/lulu.html) |
 | [Loom](#alternative-to-loom) | [OBS Studio](https://obsproject.com/download) |
 | [Magnet](#alternative-to-magnet) | [Rectangle](https://rectangleapp.com/) |
@@ -34,6 +35,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Paste](#alternative-to-paste) | [Maccy](https://github.com/p0deje/Maccy/releases) |
 | [PDF Expert](#alternative-to-pdf-expert) | [ONLYOFFICE](https://www.onlyoffice.com/download-desktop) (edit text) · [Skim](https://skim-app.sourceforge.io/) (annotate) · [PDFsam Basic](https://pdfsam.org/pdfsam-basic/) (split or merge) |
 | [Postman](#alternative-to-postman) | [Bruno](https://github.com/usebruno/bruno/releases) |
+| [TeamViewer](#alternative-to-teamviewer) | [RustDesk](https://rustdesk.com/docs/en/client/mac/) |
 | [TextExpander](#alternative-to-textexpander) | [Espanso](https://espanso.org/docs/install/mac/) |
 | [Transmit](#alternative-to-transmit) | [Cyberduck](https://cyberduck.io/download/) (FTP/SFTP) |
 | [uTorrent](#alternative-to-utorrent) | [Transmission](https://transmissionbt.com/download) |
@@ -114,6 +116,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 
 - **Forel** — Move, rename, or tag files with folder rules. Preview matches and actions with Dry Run. The free tier covers two watched folders and 300 processed files per month. [Download](https://github.com/lab421/forel/releases) · [Source](https://github.com/lab421/forel)
 
+## Alternative to Jump Desktop
+
+- **Sill** — View and control a Mac window or the entire desktop from your iPhone or iPad. Connect over a local network or USB, or use your own VPN to connect away from home. [Download for Mac](https://getsill.app/download) · [iPhone and iPad](https://apps.apple.com/app/id6816359860) · [Source](https://github.com/Saffsanity/sill)
+
 ## Alternative to Little Snitch
 
 - **LuLu** — See which apps make outgoing network connections and set rules to allow or block them. [Download](https://objective-see.org/products/lulu.html) · [Source](https://github.com/objective-see/LuLu)
@@ -151,6 +157,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Postman
 
 - **Bruno** — Build API requests, keep collections in local files, and version them with Git. Import individual Postman collections in the free edition. Bulk import requires Bruno Ultimate. [Download](https://github.com/usebruno/bruno/releases) · [Source](https://github.com/usebruno/bruno) · [Migration guide](https://docs.usebruno.com/get-started/import-export-data/postman-migration)
+
+## Alternative to TeamViewer
+
+- **RustDesk** — View and control another computer for remote support. Connect through RustDesk's public service or run your own server. [Install on macOS](https://rustdesk.com/docs/en/client/mac/) · [Source](https://github.com/rustdesk/rustdesk)
 
 ## Alternative to TextExpander
 
