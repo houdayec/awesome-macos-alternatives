@@ -1,0 +1,40 @@
+name: Suggest an alternative
+description: Recommend a free, open-source macOS app for a task people use another app for.
+title: "Alternative to [app]"
+body:
+  - type: input
+    id: app-to-replace
+    attributes:
+      label: App to replace
+      placeholder: CleanShot X
+    validations:
+      required: true
+  - type: input
+    id: alternative
+    attributes:
+      label: Open-source alternative
+      placeholder: macshot
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What does it replace?
+      description: Describe the task the alternative handles. Mention any limitation that would affect switching.
+      placeholder: Capture and annotate screenshots, including scrolling pages.
+    validations:
+      required: true
+  - type: input
+    id: license-url
+    attributes:
+      label: Open-source license URL
+      description: Link to the project's license file or official license information.
+    validations:
+      required: true
+  - type: input
+    id: download-url
+    attributes:
+      label: Free macOS download or installation URL
+      description: Link to the official download page or installation instructions.
+    validations:
+      required: true

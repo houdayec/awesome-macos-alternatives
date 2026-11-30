@@ -97,7 +97,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 
 ## Contribute
 
-Suggest an alternative or report a correction in [GitHub Issues](https://github.com/houdayec/awesome-macos-alternatives/issues). Include the app it replaces, the task it handles, and links to its open-source license and free macOS download.
+[Suggest an alternative](https://github.com/houdayec/awesome-macos-alternatives/issues/new?template=suggest-an-alternative.yml) · [Report a correction](https://github.com/houdayec/awesome-macos-alternatives/issues/new?title=Catalog+correction)
 
 ## License
 
