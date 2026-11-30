@@ -12,12 +12,15 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Adobe Photoshop](#alternative-to-adobe-photoshop) | [GIMP](https://www.gimp.org/downloads/) |
 | [Alfred](#alternative-to-alfred) | [Quicksilver](https://github.com/quicksilver/Quicksilver/releases) |
 | [Bartender](#alternative-to-bartender) | [Thaw](https://github.com/thaw-app/Thaw/releases) |
+| [Claude Code](#alternative-to-claude-code) | [OpenCode](https://opencode.ai/terminal) |
 | [CleanMyMac](#alternative-to-cleanmymac) | [Purge](https://github.com/jithin-sabu/purge-app/releases) (graphical app) · [Mole](https://github.com/tw93/Mole) (terminal) · [GrandPerspective](https://grandperspectiv.sourceforge.net/) (disk usage) |
 | [CleanShot X](#alternative-to-cleanshot-x) | [macshot](https://github.com/sw33tLie/macshot/releases) |
+| [Cursor](#alternative-to-cursor) | [Zed](https://zed.dev/download) |
 | [DaisyDisk](#alternative-to-daisydisk) | [GrandPerspective](https://grandperspectiv.sourceforge.net/) |
 | [Final Cut Pro](#alternative-to-final-cut-pro) | [Kdenlive](https://kdenlive.org/download/) |
 | [Loom](#alternative-to-loom) | [OBS Studio](https://obsproject.com/download) |
 | [Magnet](#alternative-to-magnet) | [Rectangle](https://rectangleapp.com/) |
+| [OpenAI Codex](#alternative-to-openai-codex) | [OpenCode](https://opencode.ai/terminal) |
 | [Parallels Desktop](#alternative-to-parallels-desktop) | [UTM](https://getutm.app/) |
 | [Paste](#alternative-to-paste) | [Maccy](https://github.com/p0deje/Maccy/releases) |
 | [PDF Expert](#alternative-to-pdf-expert) | [ONLYOFFICE](https://www.onlyoffice.com/download-desktop) (edit text) · [Skim](https://skim-app.sourceforge.io/) (annotate) · [PDFsam Basic](https://pdfsam.org/pdfsam-basic/) (split or merge) |
@@ -41,6 +44,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 
 - **Thaw** — Organize menu bar icons and reveal hidden items on demand. [Download](https://github.com/thaw-app/Thaw/releases) · [Source](https://github.com/thaw-app/Thaw)
 
+## Alternative to Claude Code
+
+- **OpenCode** — Run a coding agent from the terminal, review edits as diffs, and choose a model provider. Model usage may incur separate charges. [Install](https://opencode.ai/terminal) · [Desktop app](https://opencode.ai/desktop) · [Source](https://github.com/anomalyco/opencode)
+
 ## Alternative to CleanMyMac
 
 *Also known as CleanMyMac X or Clean My Mac.*
@@ -52,6 +59,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to CleanShot X
 
 - **macshot** — Capture and annotate screenshots, grab scrolling content, extract text with OCR, and record your screen. [Download](https://github.com/sw33tLie/macshot/releases) · [Source](https://github.com/sw33tLie/macshot)
+
+## Alternative to Cursor
+
+- **Zed** — Use an editor with an integrated coding agent and inline assistance. Choose a local model or connect a provider that may charge for usage. [Download](https://zed.dev/download) · [Source](https://github.com/zed-industries/zed) · [Model setup](https://zed.dev/docs/ai/llm-providers)
 
 ## Alternative to DaisyDisk
 
@@ -68,6 +79,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Magnet
 
 - **Rectangle** — Snap and resize windows by dragging them to screen edges or using keyboard shortcuts. [Download](https://rectangleapp.com/) · [Source](https://github.com/rxhanson/Rectangle)
+
+## Alternative to OpenAI Codex
+
+- **OpenCode** — Use a coding agent in the terminal or macOS desktop app and choose your own model provider. Model usage may incur separate charges. [Install](https://opencode.ai/terminal) · [Desktop app](https://opencode.ai/desktop) · [Source](https://github.com/anomalyco/opencode)
 
 ## Alternative to Parallels Desktop
 
