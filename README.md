@@ -38,6 +38,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [SoundSource](#alternative-to-soundsource) | [Vorssaint](https://github.com/vorssaint/vorssaint-utils/releases) |
 | [TeamViewer](#alternative-to-teamviewer) | [RustDesk](https://rustdesk.com/docs/en/client/mac/) |
 | [TextExpander](#alternative-to-textexpander) | [Espanso](https://espanso.org/docs/install/mac/) |
+| [Things 3](#alternative-to-things-3) | [Super Productivity](https://super-productivity.com/download/) |
 | [Transmit](#alternative-to-transmit) | [Cyberduck](https://cyberduck.io/download/) (FTP/SFTP) |
 | [uTorrent](#alternative-to-utorrent) | [Transmission](https://transmissionbt.com/download) |
 | [WinZip](#alternative-to-winzip) | [PeaZip](https://peazip.github.io/peazip-macos) |
@@ -170,6 +171,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to TextExpander
 
 - **Espanso** — Expand short abbreviations into reusable text across apps. Manage snippets and triggers in YAML. [Download](https://espanso.org/docs/install/mac/) · [Source](https://github.com/espanso/espanso)
+
+## Alternative to Things 3
+
+- **Super Productivity** — Organize tasks by project, plan your day, and track time in an offline-first app. [Download](https://super-productivity.com/download/) · [Source](https://github.com/super-productivity/super-productivity)
 
 ## Alternative to Transmit
 
