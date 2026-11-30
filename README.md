@@ -8,6 +8,8 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 
 | Replace | Try |
 | --- | --- |
+| [1Password](#alternative-to-1password) | [Bitwarden](https://bitwarden.com/download/) (device sync) · [KeePassXC](https://keepassxc.org/download/) (local vault) |
+| [AdGuard for Mac](#alternative-to-adguard-for-mac) | [uBlock Origin Lite](https://apps.apple.com/us/app/ublock-origin-lite/id6745342698?platform=mac) (Safari ad blocker) · [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome/wiki/Getting-Started) (DNS filtering) |
 | [Adobe Illustrator](#alternative-to-adobe-illustrator) | [Inkscape](https://inkscape.org/release/) |
 | [Adobe Photoshop](#alternative-to-adobe-photoshop) | [GIMP](https://www.gimp.org/downloads/) |
 | [Adobe Premiere Pro](#alternative-to-adobe-premiere-pro) | [Kdenlive](https://kdenlive.org/download/) |
@@ -20,6 +22,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Cursor](#alternative-to-cursor) | [Zed](https://zed.dev/download) |
 | [DaisyDisk](#alternative-to-daisydisk) | [GrandPerspective](https://grandperspectiv.sourceforge.net/) |
 | [Final Cut Pro](#alternative-to-final-cut-pro) | [Kdenlive](https://kdenlive.org/download/) |
+| [Little Snitch](#alternative-to-little-snitch) | [LuLu](https://objective-see.org/products/lulu.html) |
 | [Loom](#alternative-to-loom) | [OBS Studio](https://obsproject.com/download) |
 | [Magnet](#alternative-to-magnet) | [Rectangle](https://rectangleapp.com/) |
 | [OpenAI Codex](#alternative-to-openai-codex) | [OpenCode](https://opencode.ai/terminal) |
@@ -29,6 +32,16 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Postman](#alternative-to-postman) | [Bruno](https://github.com/usebruno/bruno/releases) |
 | [TextExpander](#alternative-to-textexpander) | [Espanso](https://espanso.org/docs/install/mac/) |
 | [WinZip](#alternative-to-winzip) | [PeaZip](https://peazip.github.io/peazip-macos) |
+
+## Alternative to 1Password
+
+- **Bitwarden** — Sync a personal password vault across devices on the free plan and import data from 1Password. [Download](https://bitwarden.com/download/) · [Source](https://github.com/bitwarden/clients) · [Import guide](https://bitwarden.com/help/import-from-1password/)
+- **KeePassXC** — Keep passwords in a local encrypted database and choose how to sync the vault file. It can import 1Password 1PUX and OPVault files. [Download](https://keepassxc.org/download/) · [Source](https://github.com/keepassxreboot/keepassxc) · [User guide](https://keepassxc.org/docs/KeePassXC_UserGuide)
+
+## Alternative to AdGuard for Mac
+
+- **uBlock Origin Lite** — Block ads and trackers in Safari with a browser extension. [Download for Safari](https://apps.apple.com/us/app/ublock-origin-lite/id6745342698?platform=mac) · [Source](https://github.com/uBlockOrigin/uBOL-home)
+- **AdGuard Home** — Filter ad and tracker domains for devices that use your DNS server. Ads served from the same domain as the content can still appear. [Install](https://github.com/AdguardTeam/AdGuardHome/wiki/Getting-Started) · [Source](https://github.com/AdguardTeam/AdGuardHome)
 
 ## Alternative to Adobe Illustrator
 
@@ -81,6 +94,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Final Cut Pro
 
 - **Kdenlive** — Edit multi-track video with effects, color correction, proxy editing, and subtitles. A good fit for starting projects from your original media. [Download](https://kdenlive.org/download/) · [Source](https://invent.kde.org/multimedia/kdenlive)
+
+## Alternative to Little Snitch
+
+- **LuLu** — See which apps make outgoing network connections and set rules to allow or block them. [Download](https://objective-see.org/products/lulu.html) · [Source](https://github.com/objective-see/LuLu)
 
 ## Alternative to Loom
 
