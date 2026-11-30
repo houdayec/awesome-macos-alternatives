@@ -1,0 +1,100 @@
+# Awesome macOS Alternatives
+
+Find free, open-source alternatives to popular macOS apps.
+
+## A–Z index
+
+Press **⌘F** to find an app. Links under **Replace** open the details. Links under **Try** lead to downloads or installation instructions.
+
+| Replace | Try |
+| --- | --- |
+| [Adobe Illustrator](#alternative-to-adobe-illustrator) | [Inkscape](https://inkscape.org/release/) |
+| [Adobe Photoshop](#alternative-to-adobe-photoshop) | [GIMP](https://www.gimp.org/downloads/) |
+| [Alfred](#alternative-to-alfred) | [Quicksilver](https://github.com/quicksilver/Quicksilver/releases) |
+| [Bartender](#alternative-to-bartender) | [Thaw](https://github.com/thaw-app/Thaw/releases) |
+| [CleanMyMac](#alternative-to-cleanmymac) | [Purge](https://github.com/jithin-sabu/purge-app/releases) (graphical app) · [Mole](https://github.com/tw93/Mole) (terminal) · [GrandPerspective](https://grandperspectiv.sourceforge.net/) (disk usage) |
+| [CleanShot X](#alternative-to-cleanshot-x) | [macshot](https://github.com/sw33tLie/macshot/releases) |
+| [DaisyDisk](#alternative-to-daisydisk) | [GrandPerspective](https://grandperspectiv.sourceforge.net/) |
+| [Final Cut Pro](#alternative-to-final-cut-pro) | [Kdenlive](https://kdenlive.org/download/) |
+| [Loom](#alternative-to-loom) | [OBS Studio](https://obsproject.com/download) |
+| [Magnet](#alternative-to-magnet) | [Rectangle](https://rectangleapp.com/) |
+| [Parallels Desktop](#alternative-to-parallels-desktop) | [UTM](https://getutm.app/) |
+| [Paste](#alternative-to-paste) | [Maccy](https://github.com/p0deje/Maccy/releases) |
+| [PDF Expert](#alternative-to-pdf-expert) | [ONLYOFFICE](https://www.onlyoffice.com/download-desktop) (edit text) · [Skim](https://skim-app.sourceforge.io/) (annotate) · [PDFsam Basic](https://pdfsam.org/pdfsam-basic/) (split or merge) |
+| [Postman](#alternative-to-postman) | [Bruno](https://github.com/usebruno/bruno/releases) |
+| [TextExpander](#alternative-to-textexpander) | [Espanso](https://espanso.org/docs/install/mac/) |
+| [WinZip](#alternative-to-winzip) | [PeaZip](https://peazip.github.io/peazip-macos) |
+
+## Alternative to Adobe Illustrator
+
+- **Inkscape** — Create and edit vector graphics such as logos, icons, and illustrations. It uses SVG as its native format. [Download](https://inkscape.org/release/) · [Source](https://gitlab.com/inkscape/inkscape)
+
+## Alternative to Adobe Photoshop
+
+- **GIMP** — Retouch photos and build layered compositions with masks, selections, and filters. Check a representative PSD if you exchange layered files with Photoshop users. [Download](https://www.gimp.org/downloads/) · [Source](https://gitlab.gnome.org/GNOME/gimp)
+
+## Alternative to Alfred
+
+- **Quicksilver** — Launch apps, find files, and run actions on them from the keyboard. [Download](https://github.com/quicksilver/Quicksilver/releases) · [Source](https://github.com/quicksilver/Quicksilver)
+
+## Alternative to Bartender
+
+- **Thaw** — Organize menu bar icons and reveal hidden items on demand. [Download](https://github.com/thaw-app/Thaw/releases) · [Source](https://github.com/thaw-app/Thaw)
+
+## Alternative to CleanMyMac
+
+*Also known as CleanMyMac X or Clean My Mac.*
+
+- **Purge** — Clean caches and uninstall apps from a graphical interface with a preview of the files selected for removal. [Download](https://github.com/jithin-sabu/purge-app/releases) · [Source](https://github.com/jithin-sabu/purge-app)
+- **Mole CLI** — Clean caches or uninstall apps and their leftover files from the terminal. Both actions offer a dry run. [Install and source](https://github.com/tw93/Mole)
+- **GrandPerspective** — See which files and folders take up the most space in a visual map. [Download and source](https://grandperspectiv.sourceforge.net/)
+
+## Alternative to CleanShot X
+
+- **macshot** — Capture and annotate screenshots, grab scrolling content, extract text with OCR, and record your screen. [Download](https://github.com/sw33tLie/macshot/releases) · [Source](https://github.com/sw33tLie/macshot)
+
+## Alternative to DaisyDisk
+
+- **GrandPerspective** — Scan a disk or folder and see which files account for most of the space. Reveal files in Finder from the visual map. [Download and source](https://grandperspectiv.sourceforge.net/)
+
+## Alternative to Final Cut Pro
+
+- **Kdenlive** — Edit multi-track video with effects, color correction, proxy editing, and subtitles. A good fit for starting projects from your original media. [Download](https://kdenlive.org/download/) · [Source](https://invent.kde.org/multimedia/kdenlive)
+
+## Alternative to Loom
+
+- **OBS Studio** — Record your screen, webcam, and microphone to a local video file. Use a separate service if you need a shareable link. [Download](https://obsproject.com/download) · [Source](https://github.com/obsproject/obs-studio)
+
+## Alternative to Magnet
+
+- **Rectangle** — Snap and resize windows by dragging them to screen edges or using keyboard shortcuts. [Download](https://rectangleapp.com/) · [Source](https://github.com/rxhanson/Rectangle)
+
+## Alternative to Parallels Desktop
+
+- **UTM** — Run Windows or Linux in a virtual machine. On Apple Silicon, choose an ARM guest for virtualization or use emulation for x86 guests. [Download](https://getutm.app/) · [Source](https://github.com/utmapp/UTM)
+
+## Alternative to Paste
+
+- **Maccy** — Search your local clipboard history and paste a previous item from the keyboard. [Download](https://github.com/p0deje/Maccy/releases) · [Source](https://github.com/p0deje/Maccy)
+
+## Alternative to PDF Expert
+
+- **ONLYOFFICE Desktop Editors** — Edit existing text in a PDF. Check the exported layout on a representative document before switching. [Download](https://www.onlyoffice.com/download-desktop) · [Source](https://github.com/ONLYOFFICE/DesktopEditors)
+- **Skim** — Read, highlight, and annotate PDFs. When sharing a copy, export as PDF and select **With Embedded Notes**. [Download](https://skim-app.sourceforge.io/) · [Source](https://sourceforge.net/p/skim-app/code/)
+- **PDFsam Basic** — Merge, split, rotate, or extract PDF pages locally. [Download](https://pdfsam.org/pdfsam-basic/) · [Source](https://github.com/torakiki/pdfsam)
+
+## Alternative to Postman
+
+- **Bruno** — Build API requests, keep collections in local files, and version them with Git. Import individual Postman collections in the free edition. Bulk import requires Bruno Ultimate. [Download](https://github.com/usebruno/bruno/releases) · [Source](https://github.com/usebruno/bruno) · [Migration guide](https://docs.usebruno.com/get-started/import-export-data/postman-migration)
+
+## Alternative to TextExpander
+
+- **Espanso** — Expand short abbreviations into reusable text across apps. Manage snippets and triggers in YAML. [Download](https://espanso.org/docs/install/mac/) · [Source](https://github.com/espanso/espanso)
+
+## Alternative to WinZip
+
+- **PeaZip** — Create ZIP and 7z archives, browse their contents, and extract formats such as RAR. [Download](https://peazip.github.io/peazip-macos) · [Source](https://github.com/peazip/PeaZip)
+
+## Contribute
+
+Suggest an alternative or report a correction in [GitHub Issues](https://github.com/houdayec/awesome-macos-alternatives/issues). Include the app it replaces, the task it handles, and links to its open-source license and free macOS download.
