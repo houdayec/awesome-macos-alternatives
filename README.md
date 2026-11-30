@@ -10,8 +10,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | --- | --- |
 | [Adobe Illustrator](#alternative-to-adobe-illustrator) | [Inkscape](https://inkscape.org/release/) |
 | [Adobe Photoshop](#alternative-to-adobe-photoshop) | [GIMP](https://www.gimp.org/downloads/) |
+| [Adobe Premiere Pro](#alternative-to-adobe-premiere-pro) | [Kdenlive](https://kdenlive.org/download/) |
 | [Alfred](#alternative-to-alfred) | [Quicksilver](https://github.com/quicksilver/Quicksilver/releases) |
 | [Bartender](#alternative-to-bartender) | [Thaw](https://github.com/thaw-app/Thaw/releases) |
+| [CapCut](#alternative-to-capcut) | [Shotcut](https://shotcut.org/download/) |
 | [Claude Code](#alternative-to-claude-code) | [OpenCode](https://opencode.ai/terminal) |
 | [CleanMyMac](#alternative-to-cleanmymac) | [Purge](https://github.com/jithin-sabu/purge-app/releases) (graphical app) · [Mole](https://github.com/tw93/Mole) (terminal) · [GrandPerspective](https://grandperspectiv.sourceforge.net/) (disk usage) |
 | [CleanShot X](#alternative-to-cleanshot-x) | [macshot](https://github.com/sw33tLie/macshot/releases) |
@@ -36,6 +38,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 
 - **GIMP** — Retouch photos and build layered compositions with masks, selections, and filters. Check a representative PSD if you exchange layered files with Photoshop users. [Download](https://www.gimp.org/downloads/) · [Source](https://gitlab.gnome.org/GNOME/gimp)
 
+## Alternative to Adobe Premiere Pro
+
+- **Kdenlive** — Edit video on a multi-track timeline with proxy clips, color correction, and subtitles. Try a short edit with your usual footage before moving an ongoing project. [Download](https://kdenlive.org/download/) · [Source](https://invent.kde.org/multimedia/kdenlive)
+
 ## Alternative to Alfred
 
 - **Quicksilver** — Launch apps, find files, and run actions on them from the keyboard. [Download](https://github.com/quicksilver/Quicksilver/releases) · [Source](https://github.com/quicksilver/Quicksilver)
@@ -43,6 +49,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Bartender
 
 - **Thaw** — Organize menu bar icons and reveal hidden items on demand. [Download](https://github.com/thaw-app/Thaw/releases) · [Source](https://github.com/thaw-app/Thaw)
+
+## Alternative to CapCut
+
+- **Shotcut** — Cut clips, add titles and transitions, and mix audio on a local timeline. [Download](https://shotcut.org/download/) · [Source](https://github.com/mltframework/shotcut)
 
 ## Alternative to Claude Code
 
