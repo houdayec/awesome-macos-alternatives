@@ -24,9 +24,11 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [DaisyDisk](#alternative-to-daisydisk) | [GrandPerspective](https://grandperspectiv.sourceforge.net/) |
 | [Dropbox](#alternative-to-dropbox) | [Syncthing](https://syncthing.net/downloads/) |
 | [Final Cut Pro](#alternative-to-final-cut-pro) | [Kdenlive](https://kdenlive.org/download/) |
+| [Hazel](#alternative-to-hazel) | [Forel](https://github.com/lab421/forel/releases) |
 | [Little Snitch](#alternative-to-little-snitch) | [LuLu](https://objective-see.org/products/lulu.html) |
 | [Loom](#alternative-to-loom) | [OBS Studio](https://obsproject.com/download) |
 | [Magnet](#alternative-to-magnet) | [Rectangle](https://rectangleapp.com/) |
+| [Notion](#alternative-to-notion) | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy/releases) |
 | [OpenAI Codex](#alternative-to-openai-codex) | [OpenCode](https://opencode.ai/terminal) |
 | [Parallels Desktop](#alternative-to-parallels-desktop) | [UTM](https://getutm.app/) |
 | [Paste](#alternative-to-paste) | [Maccy](https://github.com/p0deje/Maccy/releases) |
@@ -36,6 +38,7 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 | [Transmit](#alternative-to-transmit) | [Cyberduck](https://cyberduck.io/download/) (FTP/SFTP) |
 | [uTorrent](#alternative-to-utorrent) | [Transmission](https://transmissionbt.com/download) |
 | [WinZip](#alternative-to-winzip) | [PeaZip](https://peazip.github.io/peazip-macos) |
+| [Wispr Flow](#alternative-to-wispr-flow) | [Handy](https://github.com/cjpais/Handy/releases) |
 
 ## Alternative to 1Password
 
@@ -107,6 +110,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 
 - **Kdenlive** — Edit multi-track video with effects, color correction, proxy editing, and subtitles. A good fit for starting projects from your original media. [Download](https://kdenlive.org/download/) · [Source](https://invent.kde.org/multimedia/kdenlive)
 
+## Alternative to Hazel
+
+- **Forel** — Move, rename, or tag files with folder rules. Preview matches and actions with Dry Run. The free tier covers two watched folders and 300 processed files per month. [Download](https://github.com/lab421/forel/releases) · [Source](https://github.com/lab421/forel)
+
 ## Alternative to Little Snitch
 
 - **LuLu** — See which apps make outgoing network connections and set rules to allow or block them. [Download](https://objective-see.org/products/lulu.html) · [Source](https://github.com/objective-see/LuLu)
@@ -118,6 +125,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to Magnet
 
 - **Rectangle** — Snap and resize windows by dragging them to screen edges or using keyboard shortcuts. [Download](https://rectangleapp.com/) · [Source](https://github.com/rxhanson/Rectangle)
+
+## Alternative to Notion
+
+- **AppFlowy** — Organize pages and databases in a workspace. Try importing a small Notion export first to check how your pages and databases come through. [Download](https://github.com/AppFlowy-IO/AppFlowy/releases) · [Source](https://github.com/AppFlowy-IO/AppFlowy) · [Import guide](https://docs.appflowy.io/docs/guides/import-from-notion)
 
 ## Alternative to OpenAI Codex
 
@@ -158,6 +169,10 @@ Press **⌘F** to find an app. Links under **Replace** open the details. Links u
 ## Alternative to WinZip
 
 - **PeaZip** — Create ZIP and 7z archives, browse their contents, and extract formats such as RAR. [Download](https://peazip.github.io/peazip-macos) · [Source](https://github.com/peazip/PeaZip)
+
+## Alternative to Wispr Flow
+
+- **Handy** — Dictate text into your apps with a keyboard shortcut. Transcription runs offline after you download a speech model. [Download](https://github.com/cjpais/Handy/releases) · [Source](https://github.com/cjpais/Handy)
 
 ## Contribute
 
